@@ -1,0 +1,26 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# CatBoost training logs and metadata
+catboost_info/
+
+# Datasets (Exclude large CSVs to keep the repo lightweight)
+data/*.csv
+
+# Output files and Models
+outputs/*.csv
+outputs/*.pkl
+
+# Python environments and cache
+__pycache__/
+*.pyc
+.env
+venv/
+env/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# PowerBI files
+*.pbix
